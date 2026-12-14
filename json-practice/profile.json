@@ -1,5 +1,11 @@
 {
-    "name":"joselin", "grade": "12th",
-    "isSenior": "true",
-    "favoriteFoods": ["lasagna","Pasta","tacos de biria"], "nickname": "Jos"
+    "name": "joselin",
+    "grade": 12,
+    "isSenior": true,
+    "favoriteFoods": [
+        "lasagna",
+        "Pasta",
+        "tacos de biria"
+    ],
+    "nickname": "Jos"
 }
