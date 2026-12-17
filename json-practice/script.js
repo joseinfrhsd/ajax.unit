@@ -12,10 +12,15 @@ profileRequest.onload = function(){
 profileRequest.send();
 
 //TASK 2 
-let playlist = new XMLHttpRequest();
-playlist.open("GET", "playlist.json");
+let playlistRequest = new XMLHttpRequest();
+playlistRequest.open("GET", "playlist.json");
 playlistRequest.onload = function(){
     let playlist = JSON.parse(playlistRequest.responseText);
-    console.log(playlist.length);
+    console.log("how many songs:" + playlist.length);
+    console.log("the first song:" + playlist[0].title);
+    console.log("the third song artist:" + playlist[2].artist);
+    console.log(`last title: ${playlist [playlist.length-1].title}`);
+    console.log("minutes:" + (playlist[0].minutes + playlist[1].minutes));
+
 };
 playlistRequest.send();
