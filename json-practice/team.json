@@ -1,8 +1,30 @@
 {
-    "teamName": "The power puff girls",
-    "sport": "Track",
+    "teamName": "Power Puff Girls",
+    "sport": "Track and field",
+    "coach": {
+        "name": "Sydney",
+        "yearsCoaching": 0
+    },
     "players": [
-        {"name": "karen",
-    "number": 0,
-    ],
+        {
+            "name": "Allyson Felix",
+            "number": 1,
+            "position": "sprinter"
+        },
+        {
+            "name": "Jackie Joyner-Kersee",
+            "number": 2,
+            "position": "jumper"
+        },
+        {
+            "name": "Wilma Rudolph",
+            "number": 3,
+            "position": "sprinter"
+        },
+        {
+            "name": "Beatrice Chebet",
+            "number": 4,
+            "position": "distance"
+        }
+    ]
 }

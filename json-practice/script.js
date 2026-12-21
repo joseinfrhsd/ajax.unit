@@ -24,3 +24,16 @@ playlistRequest.onload = function(){
 
 };
 playlistRequest.send();
+
+//TASK 3
+let teamRequest = new XMLHttpRequest();
+teamRequest.open("GET", "team.json");
+teamRequest.onload = function(){
+    let team = JSON.parse(teamRequest.responseText);
+console.log("Team Name:" + team.teamName);
+console.log("coach's years:" + team.coach.yearsCoaching);
+console.log("First player name:" + team.players[0].name);
+console.log("Third position:" + team.players[2].position);
+console.log("coach's name:" + team.coach.name);
+};
+teamRequest.send();
