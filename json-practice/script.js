@@ -35,5 +35,30 @@ console.log("coach's years:" + team.coach.yearsCoaching);
 console.log("First player name:" + team.players[0].name);
 console.log("Third position:" + team.players[2].position);
 console.log("coach's name:" + team.coach.name);
+console.log("how many players?:" + team.players.length);
+console.log("last player number:" + team.players[3].number);
 };
 teamRequest.send();
+
+//TASK 4 
+let menuRequest = new XMLHttpRequest();
+menuRequest.open("GET", "menu.json");
+menuRequest.onload = function(){
+    let menu = JSON.parse(menuRequest.responseText);
+    console.log(menuRequest.status);
+    console.log("the date:" + menu.date);
+    console.log("many items:" + menu.items.length);
+    console.log("second item:" + menu.items[1].item);
+    console.log("Pizza + salad price:" + (menu.items[0].price + menu.items[2].price) );
+};
+menuRequest.send();
+//eleminated all the console logs marked as an ERROR 
+
+//TASK 5 
+let newSong = {
+    title: "The Resistance", 
+    artist: "drake",
+    minutes: 3.5,
+    explicit: false
+}
+console.log(JSON.stringify(newSong));

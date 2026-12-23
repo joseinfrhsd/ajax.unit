@@ -1,23 +1,32 @@
-[{"title": "Novacane", 
-"artist": "Frank Ocean",
-"minutes": 3.5,
- "explicit": false
-},
-{"title": "Nothing",
- "artist": "Steve Lacy",
-"minutes": 3.5, 
-"explicit": false
-},
-{
-  "title": "Rechazame",
-  "artist": "Prince Royce",
-  "minutes": 3.5, 
-"explicit": false
-},
-{
-      "title": "Raindance",
-  "artist": "Dave and Tems",
-  "minutes": 3.5, 
-"explicit": false
-}
+[
+  {
+    "title": "Novacane",
+    "artist": "Frank Ocean",
+    "minutes": 3.5,
+    "explicit": false
+  },
+  {
+    "title": "Nothing",
+    "artist": "Steve Lacy",
+    "minutes": 3.5,
+    "explicit": false
+  },
+  {
+    "title": "Rechazame",
+    "artist": "Prince Royce",
+    "minutes": 3.5,
+    "explicit": false
+  },
+  {
+    "title": "Raindance",
+    "artist": "Dave and Tems",
+    "minutes": 3.5,
+    "explicit": false
+  },
+  {
+    "title": "The Resistance",
+    "artist": "drake",
+    "minutes": 3.5,
+    "explicit": false
+  }
 ]
